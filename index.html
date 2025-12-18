@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O‘quv Markazi</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- VIDEO BACKGROUND -->
+  <video class="video-background" autoplay muted loop playsinline poster="/media/poster.jpg">
+    <source src="media/bosh.mp4" type="video/mp4">
+  </video>
+<!-- NAVIGATION BAR -->
+<header class="navbar">
+  <div class="container">
+    <div class="logo">O‘quv Markazi</div>
+    <nav class="nav-links">
+      <a href="#bosh">Bosh sahifa</a>
+      <a href="#courses">Kurslar</a>
+      <a href="#about">Biz haqimizda</a>
+      <a href="#register">Ro‘yxatdan o‘tish</a>
+      <a href="#contact">Aloqa</a>
+    </nav>
+  </div>
+</header>
+
+  <!-- SWIPER SLIDER -->
+  <div class="swiper swiper-main">
+    <div class="swiper-wrapper">
+
+      <!-- 1-SLIDE: Brend -->
+      <div class="swiper-slide slide" id="bosh">
+        <div class="slide__content">
+          <h2>O‘QUV MARKAZI</h2>
+          <p>Zamonaviy kasblar sari ishonchli qadam</p>
+          <button onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">Ro‘yxatdan o‘tish</button>
+        </div>
+      </div>
+
+      <!-- 2-SLIDE: Kurslar -->
+      <div class="swiper-slide slide" id="courses">
+        <div class="slide__content">
+          <h2>KURSLARIMIZ</h2>
+          <p>Kompyuter · Web dasturlash · CCNA · Ingliz tili</p>
+          <button onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">Batafsil</button>
+        </div>
+      </div>
+
+      <!-- 3-SLIDE: Afzalliklar -->
+      <div class="swiper-slide slide" id="about">
+        <div class="slide__content">
+          <h2>NEGA BIZ?</h2>
+          <p>Amaliy darslar · Tajribali ustozlar · Sertifikat</p>
+          <button onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">Biz haqimizda</button>
+        </div>
+      </div>
+
+      <!-- 4-SLIDE: Aloqa -->
+      <div class="swiper-slide slide" id="contact">
+        <div class="slide__content">
+          <h2>BOG‘LANISH</h2>
+          <p>📞 +998 90 070 00 22· 📍 Shahrisabz</p>
+          <button onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">Yozilish</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Pagination & Navigation -->
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+
+  <!-- REGISTRATION FORM -->
+  <div class="form-wrapper" id="register">
+    <form class="register-form">
+      <h3>Kursga yozilish</h3>
+      <input type="text" placeholder="Ism familiya" required>
+      <input type="tel" placeholder="Telefon raqam" required>
+      <select>
+        <option>Kursni tanlang</option>
+        <option>Kompyuter savodxonligi</option>
+        <option>Web dasturlash</option>
+        <option>CCNA</option>
+        <option>Ingliz tili</option>
+      </select>
+      <button type="submit">Yuborish</button>
+    </form>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

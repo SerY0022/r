@@ -1,0 +1,90 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:sans-serif;color:#fff;background:#000;}
+
+.video-background{
+  position: fixed; inset:0;
+  width:100%; height:100%;
+  object-fit: cover; z-index:-2;
+  transform: scale(1.08); transition: filter .6s ease;
+}
+
+.slide{
+  position: relative; height:100vh;
+  display:flex; align-items:center; justify-content:center;
+  text-align:center; overflow:hidden;
+}
+.slide::after{
+  content:""; position:absolute; inset:0;
+  background: rgba(0,0,0,0.45); z-index:0;
+}
+
+.slide__content{position:relative; z-index:1;}
+.slide__content h2{font-size:3rem; margin-bottom:1rem;}
+.slide__content p{font-size:1.25rem; margin-bottom:2rem;}
+button{
+  padding:10px 35px; border-radius:50px;
+  border:1px solid rgba(255,255,255,0.9);
+  background:transparent; color:#fff;
+  cursor:pointer; transition:.3s;
+}
+button:hover{background:rgba(255,255,255,0.1);}
+
+.swiper-slide{display:flex;align-items:center;justify-content:center;}
+.swiper-button-prev,.swiper-button-next{color:#fff;}
+.swiper-pagination-bullet{background:#e3e5ee; opacity:0.8;}
+
+.form-wrapper{
+  min-height:100vh; display:flex;
+  align-items:center; justify-content:center; background:#000;
+}
+.register-form{
+  background: rgba(0,0,0,.6); padding:40px;
+  border-radius:20px; width:320px; text-align:center;
+}
+.register-form h3{margin-bottom:20px;}
+.register-form input,
+.register-form select{
+  width:100%; margin-bottom:15px;
+  padding:10px; border-radius:8px; border:none;
+}
+
+@media(max-width:768px){
+  .video-background{display:none;}
+  body{background:url("/media/poster.jpg") center/cover no-repeat;}
+}
+/* NAVBAR */
+.navbar{
+  position: fixed;
+  top:0; left:0; width:100%;
+  background: rgba(0,0,0,0.6); /* rasmiy semi-transparent */
+  display:flex;
+  justify-content:center;
+  z-index:10;
+  padding:15px 0;
+  backdrop-filter: blur(6px);
+}
+
+.navbar .container{
+  width:90%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.navbar .logo{
+  font-size:1.5rem;
+  font-weight:bold;
+  color:#fff;
+}
+
+.navbar .nav-links a{
+  color:#fff;
+  margin-left:25px;
+  text-decoration:none;
+  font-weight:500;
+  transition:0.3s;
+}
+
+.navbar .nav-links a:hover{
+  color:#ffd700; /* rasmiy highlight rang */
+}
